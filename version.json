@@ -1,0 +1,55 @@
+{
+  "updatedAt": "2026-12-08T13:41:00Z",
+  "apps": {
+    "universal": {
+      "appKey": "universal",
+      "packageName": "com.orbitotp.app",
+      "versionCode": 6,
+      "versionName": "0.0.6",
+      "forceUpdate": false,
+      "sha256": "e598f13b589434c56b78bdc2cfe837b5a1c0954b6a49f9e63f09467e76e85189",
+      "asset": "universal.apk",
+      "downloadUrl": "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/universal.apk"
+    },
+    "amit": {
+      "appKey": "amit",
+      "packageName": "sms.caphunter.online",
+      "versionCode": 6,
+      "versionName": "0.0.6",
+      "forceUpdate": false,
+      "sha256": "593dee3182e76fee504e6054f36a32d2b63c8b7f62b79e2af32276e6c02110a3",
+      "asset": "amit.apk",
+      "downloadUrl": "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/amit.apk"
+    },
+    "admin": {
+      "appKey": "admin",
+      "packageName": "sms.mailbady.com",
+      "versionCode": 6,
+      "versionName": "0.0.6",
+      "forceUpdate": false,
+      "sha256": "e617159f04d606101f1b270b62cdaa10cfc69f731101ba1ddd40dbd1aa7eb7bf",
+      "asset": "admin.apk",
+      "downloadUrl": "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/admin.apk"
+    },
+    "lollipop": {
+      "appKey": "lollipop",
+      "packageName": "sms.mailbady.com",
+      "versionCode": 6,
+      "versionName": "0.0.6-lollipop",
+      "forceUpdate": false,
+      "sha256": "a5867462e95f36324a58677bc1f8331457e8e4fd30decde24856c4677ab8b2f0",
+      "asset": "lollipop.apk",
+      "downloadUrl": "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/lollipop.apk"
+    },
+    "easepay": {
+      "appKey": "easepay",
+      "packageName": "com.easepay.app",
+      "versionCode": 6,
+      "versionName": "0.0.6",
+      "forceUpdate": false,
+      "sha256": "5d325cbf1e1ab4266e019c5a4c590c8414e7a893c1a587e86525a57f80826ec9",
+      "asset": "easepay.apk",
+      "downloadUrl": "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/easepay.apk"
+    }
+  }
+}
