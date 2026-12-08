@@ -1,10 +1,10 @@
 {
-    "updatedAt":  "2026-12-08T19:18:37Z",
+    "updatedAt":  "2026-12-08T19:33:41Z",
     "apps":  {
                  "universal":  {
                                    "appKey":  "universal",
                                    "versionName":  "0.0.1",
-                                   "sha256":  "cb20c756dde5722a53b09f4fd1ccdf62faf29a2adc354f2639df2724cc3753c0",
+                                   "sha256":  "971920a9a7cf45e7488e2b572d8d964a72fea904a373febdd3ee5bc899827756",
                                    "versionCode":  1,
                                    "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/universal.apk",
                                    "forceUpdate":  false,
@@ -13,7 +13,7 @@
                  "amit":  {
                               "appKey":  "amit",
                               "versionName":  "0.0.1",
-                              "sha256":  "30b793a53b49c76ec6084f336fafda1ddb66660c1663890869a4a0a313773272",
+                              "sha256":  "6c5f5b870d4fce738b5ecb667caf94540e811b30993e4db626bc8e94446ee8f3",
                               "versionCode":  1,
                               "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/amit.apk",
                               "forceUpdate":  false,
@@ -22,7 +22,7 @@
                  "admin":  {
                                "appKey":  "admin",
                                "versionName":  "0.0.1",
-                               "sha256":  "351a8919ca4264a6eef0dfcf6d09cabf9259eaf8972f6236f689ec3766a626c5",
+                               "sha256":  "acbc6e93aa8a606da240488d1dc317a1191ab010e3f670b165ac99522b4e566e",
                                "versionCode":  1,
                                "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/admin.apk",
                                "forceUpdate":  false,
@@ -31,7 +31,7 @@
                  "easepay":  {
                                  "appKey":  "easepay",
                                  "versionName":  "0.0.1",
-                                 "sha256":  "c9585171bea734a4dfb7d379d27d395080a917310165768754890056102183e5",
+                                 "sha256":  "23e7543438b296741ce8b5864ee7c3adca227ea9f1ea4f7bb3337e39573a3e95",
                                  "versionCode":  1,
                                  "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/easepay.apk",
                                  "forceUpdate":  false,
@@ -40,7 +40,7 @@
                  "lollipop":  {
                                   "appKey":  "lollipop",
                                   "versionName":  "0.0.1-lollipop",
-                                  "sha256":  "55da44a4d40f3913d1c63e99212a661178b4949007e172e554704d357b781987",
+                                  "sha256":  "160aacdefe1476d6f64613ea21aaf056e4613f6eb14f08ef6687a150ce46d5ac",
                                   "versionCode":  1,
                                   "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/lollipop.apk",
                                   "forceUpdate":  false,
