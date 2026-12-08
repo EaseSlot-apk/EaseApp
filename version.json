@@ -1,55 +1,50 @@
 {
-    "updatedAt":  "2026-12-08T16:19:15Z",
+    "updatedAt":  "2026-12-08T19:18:37Z",
     "apps":  {
                  "universal":  {
                                    "appKey":  "universal",
-                                   "packageName":  "com.orbitotp.app",
-                                   "versionCode":  7,
                                    "versionName":  "0.0.1",
+                                   "sha256":  "cb20c756dde5722a53b09f4fd1ccdf62faf29a2adc354f2639df2724cc3753c0",
+                                   "versionCode":  1,
+                                   "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/universal.apk",
                                    "forceUpdate":  false,
-                                   "sha256":  "42da4428e9afc32160b87c1759261313bb1384fed77682d1e1e612e80d9e37da",
-                                   "asset":  "universal.apk",
-                                   "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/universal.apk"
+                                   "asset":  "universal.apk"
                                },
                  "amit":  {
                               "appKey":  "amit",
-                              "packageName":  "sms.caphunter.online",
-                              "versionCode":  7,
                               "versionName":  "0.0.1",
+                              "sha256":  "30b793a53b49c76ec6084f336fafda1ddb66660c1663890869a4a0a313773272",
+                              "versionCode":  1,
+                              "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/amit.apk",
                               "forceUpdate":  false,
-                              "sha256":  "b44f84b61cd04507adcdbc157ec3f6df3230acfa83ce62af37de14134cef090d",
-                              "asset":  "amit.apk",
-                              "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/amit.apk"
+                              "asset":  "amit.apk"
                           },
                  "admin":  {
                                "appKey":  "admin",
-                               "packageName":  "sms.mailbady.com",
-                               "versionCode":  7,
                                "versionName":  "0.0.1",
+                               "sha256":  "351a8919ca4264a6eef0dfcf6d09cabf9259eaf8972f6236f689ec3766a626c5",
+                               "versionCode":  1,
+                               "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/admin.apk",
                                "forceUpdate":  false,
-                               "sha256":  "ee89528bdb254e310b5738bb2fd6fa5b0b62f07a6b94a704bdd0c0e923add022",
-                               "asset":  "admin.apk",
-                               "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/admin.apk"
+                               "asset":  "admin.apk"
                            },
-                 "lollipop":  {
-                                  "appKey":  "lollipop",
-                                  "packageName":  "sms.mailbady.com",
-                                  "versionCode":  7,
-                                  "versionName":  "0.0.1-lollipop",
-                                  "forceUpdate":  false,
-                                  "sha256":  "1bf89535c935ca1d14a962b056ca6a1f39e469dcd47e896325b538887437daa5",
-                                  "asset":  "lollipop.apk",
-                                  "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/lollipop.apk"
-                              },
                  "easepay":  {
                                  "appKey":  "easepay",
-                                 "packageName":  "com.easepay.app",
-                                 "versionCode":  7,
                                  "versionName":  "0.0.1",
+                                 "sha256":  "c9585171bea734a4dfb7d379d27d395080a917310165768754890056102183e5",
+                                 "versionCode":  1,
+                                 "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/easepay.apk",
                                  "forceUpdate":  false,
-                                 "sha256":  "fbda65281ecc067ca68cc522c86babf3bd665f5c554d5418bffb88222a5f965c",
-                                 "asset":  "easepay.apk",
-                                 "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/easepay.apk"
-                             }
+                                 "asset":  "easepay.apk"
+                             },
+                 "lollipop":  {
+                                  "appKey":  "lollipop",
+                                  "versionName":  "0.0.1-lollipop",
+                                  "sha256":  "55da44a4d40f3913d1c63e99212a661178b4949007e172e554704d357b781987",
+                                  "versionCode":  1,
+                                  "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/lollipop.apk",
+                                  "forceUpdate":  false,
+                                  "asset":  "lollipop.apk"
+                              }
              }
 }
