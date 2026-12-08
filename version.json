@@ -1,53 +1,53 @@
 {
-    "updatedAt":  "2026-12-08T16:03:42Z",
+    "updatedAt":  "2026-12-08T16:19:15Z",
     "apps":  {
                  "universal":  {
                                    "appKey":  "universal",
                                    "packageName":  "com.orbitotp.app",
-                                   "versionCode":  5,
-                                   "versionName":  "0.0.5",
+                                   "versionCode":  7,
+                                   "versionName":  "0.0.1",
                                    "forceUpdate":  false,
-                                   "sha256":  "fa081ce5e3df2c8c4c8266a46ff63deeeb7e3cc4d0f5209bbc913975f0f116a4",
+                                   "sha256":  "42da4428e9afc32160b87c1759261313bb1384fed77682d1e1e612e80d9e37da",
                                    "asset":  "universal.apk",
                                    "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/universal.apk"
                                },
                  "amit":  {
                               "appKey":  "amit",
                               "packageName":  "sms.caphunter.online",
-                              "versionCode":  5,
-                              "versionName":  "0.0.5",
+                              "versionCode":  7,
+                              "versionName":  "0.0.1",
                               "forceUpdate":  false,
-                              "sha256":  "d434cebee7618aaada3e0ed4be51ace5ee89ed11db3bccc95d4fc33954b4f214",
+                              "sha256":  "b44f84b61cd04507adcdbc157ec3f6df3230acfa83ce62af37de14134cef090d",
                               "asset":  "amit.apk",
                               "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/amit.apk"
                           },
                  "admin":  {
                                "appKey":  "admin",
                                "packageName":  "sms.mailbady.com",
-                               "versionCode":  5,
-                               "versionName":  "0.0.5",
+                               "versionCode":  7,
+                               "versionName":  "0.0.1",
                                "forceUpdate":  false,
-                               "sha256":  "05ffcb1d017a58b81adc158ca56710b1e4ede821cac3afb65c7940721dc4f780",
+                               "sha256":  "ee89528bdb254e310b5738bb2fd6fa5b0b62f07a6b94a704bdd0c0e923add022",
                                "asset":  "admin.apk",
                                "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/admin.apk"
                            },
                  "lollipop":  {
                                   "appKey":  "lollipop",
                                   "packageName":  "sms.mailbady.com",
-                                  "versionCode":  5,
-                                  "versionName":  "0.0.5-lollipop",
+                                  "versionCode":  7,
+                                  "versionName":  "0.0.1-lollipop",
                                   "forceUpdate":  false,
-                                  "sha256":  "929ed89962f201c69878f097a679134e9a413052ef9b5ad05760b48b37c6d874",
+                                  "sha256":  "1bf89535c935ca1d14a962b056ca6a1f39e469dcd47e896325b538887437daa5",
                                   "asset":  "lollipop.apk",
                                   "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/lollipop.apk"
                               },
                  "easepay":  {
                                  "appKey":  "easepay",
                                  "packageName":  "com.easepay.app",
-                                 "versionCode":  5,
-                                 "versionName":  "0.0.5",
+                                 "versionCode":  7,
+                                 "versionName":  "0.0.1",
                                  "forceUpdate":  false,
-                                 "sha256":  "4f8c4e7c691d38be199073a48be9b64d8a56e47c5b9384f4475472c11fdead61",
+                                 "sha256":  "fbda65281ecc067ca68cc522c86babf3bd665f5c554d5418bffb88222a5f965c",
                                  "asset":  "easepay.apk",
                                  "downloadUrl":  "https://github.com/EaseSlot-apk/EaseApp/releases/latest/download/easepay.apk"
                              }
